@@ -1,0 +1,87 @@
+
+/* <form action="/instagram/<%post.username%>?_method=PATCH" method="post"> */
+/* let newCaption=req.body.caption;
+    post.caption=newCaption; */
+    /* post.images.forEach(image => {
+      image.caption=newCaption;
+  }); */
+  /* console.log(post);
+    console.log(req.body.caption); */
+
+
+   /* //edit.ejs */
+    /* Username:@<%=post.name%> <br>
+    Post number:<%=post.images.postnum%> <br>
+    <form method="post"action="http://localhost:3000/<%=post.name%>/<%=post.postnum%>edit?_method=PATCH">
+    Edit your caption <br><textarea name="caption" rows="6" cols="37"id=""></textarea><br>
+    <button>Submit</button> */
+
+    /* //page.ejs
+    <% for(let pos of post.images){%>
+      <img src="<%= pos.image %>" alt=""> <br>
+      <span><%=pos.caption%></span>&nbsp; &nbsp; <a href="http://localhost:3000/<%=post.id%>/edit">edit</a>
+      <p>Like: <%= pos.likes %>&nbsp;&nbsp; Comments: <%= pos.comments %></p>
+      <hr>
+ <% } %> */
+
+ /* let userPost=posts.images.find(p=>
+        p.postid==id
+    ); */
+
+body {
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5; /* Light background color */
+    font-family: Arial, sans-serif;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+  
+  button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .follow-btn {
+    background-color: #4d85ec; /* Blue for follow button */
+    color: white;
+  }
+  
+  .message-btn {
+    background-color:#4d85ec ; /* Gray for message button */
+    color: white;
+  }
+  
+  p {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #888; /* Gray for follower and following info */
+  }
+  
+  hr {
+    border: none;
+    border-top: 1px solid #ddd; /* Light gray separator line */
+    margin: 15px 0;
+  }
+  
+  img {
+    height: 200px; /* Increased image height for better visibility */
+    width: 200px;
+    border-radius: 5px;
+    margin: 10px auto; /* Center the image */
+  }
+  
+  .post-info {
+    text-align: center;
+    margin-top: 5px;
+    font-size: 14px;
+    color: #666; /* Darker gray for likes and comments */
+  }
+  

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h2>This Id Belongs To @<%= post.name %> </h2>
+    <button class="follow-btn">Follow</button><button class="message-btn">Message</button>
+    <p>Follower: <%= post.followers %> &nbsp; Following: <%= post.following %></p>
+    <hr>
+    <div>
+
+    </div>
+    <% for(let pos of post.images){%>
+        <!-- <h4>Post id:<%=pos.postid%></h4> -->
+        <img src="<%= pos.image %>" alt=""> <br>
+        <p>Like: <%= pos.likes %>&nbsp;&nbsp; Comments: <%= pos.comments %></p>
+        <span><%=pos.caption%></span>&nbsp;&nbsp;<a href="http://localhost:3000/<%=pos.postid%>/edit">Edit</a>
+        <form method="post"action="http://localhost:3000/<%=post.id%>/<%=pos.postid%>?_method=DELETE">
+            <button class="follow-btn">Delete post</button>
+        </form>
+        <hr>
+    <% } %>
+    <a href="http://localhost:3000/<%=post.id%>/new">Add new post</a>
+
+</body>
+<script src="/app.js"></script>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    Post id:<%=foundPost.postid%> <br>
+    <form method="post"action="http://localhost:3000/<%=foundPost.postid%>/<%=username%>/edit?_method=PATCH">
+    <img src="<%=foundPost.image%>" alt=""><br>
+    Edit your caption <br><textarea name="caption" rows="6" cols="37"id=""></textarea><br>
+    <button class="follow-btn">Submit</button> 
+</form>
+</body>
+</html>
